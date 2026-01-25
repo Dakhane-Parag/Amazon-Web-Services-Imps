@@ -1,0 +1,83 @@
+What EC2 is: I learned that EC2 stands for Elastic Cloud Compute, essentially a virtual server on AWS's cloud platform. The "elastic" aspect means it can scale resources up or down as needed.
+
+Why EC2 is popular: The main advantages are reduced maintenance effort, as AWS handles upgrades, security, and uptime, and cost efficiency due to the "pay-as-you-go" model.
+
+Types of EC2 instances: The video highlighted various types like general purpose, compute optimized, memory optimized, storage optimized, and accelerated compute. The choice depends on the application's specific needs, such as heavy data analytics or machine learning.
+
+Regions and Availability Zones: I now understand that regions are global data centers (e.g., Mumbai, North Virginia), and availability zones are isolated locations within a region. This is crucial for ensuring low latency and high availability for applications, especially for clients with data sovereignty requirements
+
+Types of Instances:
+1. General Purpose Instances
+Provide a balanced mix of CPU, memory, and networking.
+Suitable for most common workloads and applications.
+Used for web servers, backend apps, and small databases.
+Examples: t3, t4g, m5, m6i.
+
+2. Compute Optimized Instances
+Designed for workloads needing high processing power.
+Offer more CPU performance compared to other types.
+Used for gaming servers, batch processing, and ML inference.
+Examples: c5, c6i.
+
+3. Memory Optimized Instances
+Built for applications requiring large amounts of RAM.
+Best when data must be stored and accessed in memory quickly.
+Used for Redis, real-time analytics, and enterprise apps.
+Examples: r5, r6i, x1.
+
+4. Storage Optimized Instances
+Provide very fast read/write performance for storage-heavy tasks.
+Designed for high IOPS and low-latency disk access.
+Used for NoSQL databases, log processing, and data warehousing.
+Examples: i3, i4i, d2.
+
+ 5. Accelerated Computing (GPU) Instances
+Use GPUs or special hardware accelerators for heavy computation.
+Best for AI/ML training, graphics rendering, and simulations.
+Provide much faster performance than CPU-only instances.
+Examples: p3, p4, g4, g5.
+
+ 6. Burstable Performance Instances
+Low-cost instances that handle occasional CPU spikes.
+Earn CPU credits during idle time and use them when needed.
+Ideal for small websites, dev/test environments.
+Examples: t2, t3, t4g.
+
+
+
+AMI (Amazon Machine Image)
+An AMI is a template used to launch an EC2 instance.
+AMIs include the OS, pre-installed software, and configurations.
+You can create custom AMIs for faster deployment.
+
+⭐ Storage (EBS & Instance Store)
+EBS (Elastic Block Store) provides persistent storage for EC2.
+Data in EBS remains even after stopping the instance.
+Instance store is temporary storage lost when the instance stops.
+EBS volumes can be backed up using snapshots.
+
+⭐ Security
+Security Groups act as virtual firewalls controlling inbound/outbound traffic.
+EC2 access is usually done via SSH (Linux) or RDP (Windows).
+Key pairs are used for secure login instead of passwords.
+
+⭐ Networking
+EC2 runs inside a VPC (Virtual Private Cloud).
+Instances can have public IPs (internet access) or private IPs (internal only).
+Elastic IP provides a static public IP address.
+
+⭐ Scaling and Availability
+EC2 supports Auto Scaling, which adds/removes instances based on demand.
+Load Balancers distribute traffic across multiple EC2 instances.
+EC2 instances are launched in Availability Zones for high availability.
+
+⭐ Pricing Models (Very Important)
+On-Demand: Pay per second/hour, no commitment.
+Reserved Instances: Cheaper for long-term usage (1–3 years).
+Spot Instances: Lowest cost but can be interrupted anytime.
+Dedicated Hosts: Physical server dedicated to one customer.
+
+⭐ Monitoring & Management
+EC2 monitoring is done using CloudWatch (CPU, memory, network metrics).
+Logs and automation can be managed through AWS Systems Manager.
+Instance health and recovery can be configured for reliability.
